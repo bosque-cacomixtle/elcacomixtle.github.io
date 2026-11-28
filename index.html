@@ -7,6 +7,7 @@
 <link rel="icon" href="img/logo-lpas.png">
 <link rel="stylesheet" href="lib/leaflet.css">
 <link rel="stylesheet" href="lib/juego-hormiga.css">
+<link rel="stylesheet" href="lib/juego-tamiz.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -175,6 +176,17 @@ code{overflow-wrap:anywhere}
 .c0{background:var(--t-sol)}.c1{background:var(--t-cielo)}.c2{background:var(--t-coral)}.c3{background:var(--t-hoja)}
 .r0{background:var(--sol)}.r1{background:#8fd0fb}.r2{background:#ffb0a3}.r3{background:#bfe39d}
 
+.mj-iconos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0 0}
+.mj-btn{display:grid;justify-items:center;text-align:center;gap:6px;padding:18px 12px;border-radius:22px;border:3px solid var(--line);background:var(--bg);min-height:0;line-height:1.2;font:inherit;color:var(--ink);cursor:pointer;transition:transform .15s}
+.mj-btn:hover{transform:translateY(-3px);border-color:var(--turq)}
+.mj-btn[aria-expanded=true]{border-color:var(--coral);background:var(--t-coral)}
+.mj-btn b{font:800 20px/1.15 "Barlow Semi Condensed",Barlow,sans-serif}.mj-btn small{font-size:14px;color:var(--mute);font-weight:600}
+.mj-ico{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;color:var(--sombra)}
+.mj-ico canvas{width:64px;height:64px;image-rendering:pixelated}.mj-ico svg{width:70px;height:auto}
+.c-sol{background:var(--sol)}.c-cielo{background:#8fd0fb}.c-turq{background:var(--turq)}
+.mj-panel{margin-top:22px;scroll-margin-top:80px}.mj-panel[hidden]{display:none}
+.arriera.tamiz-caja{background:#8fd0fb}
+@media(max-width:640px){.mj-iconos{grid-template-columns:minmax(0,1fr)}.mj-btn{grid-template-columns:72px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;column-gap:14px}.mj-ico{width:72px;height:72px;grid-row:span 2}.mj-ico canvas{width:48px;height:48px}.mj-ico svg{width:54px}}
 .arriera{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;background:var(--sol);color:var(--sombra);border-radius:24px;padding:clamp(18px,3vw,36px)}
 .arriera-txt p{font-size:17px;font-weight:600;max-width:34em}
 @media(max-width:820px){.arriera{grid-template-columns:minmax(0,1fr)}}
@@ -345,26 +357,43 @@ dialog form{display:grid;gap:12px;padding:20px}
       <div class="r3"><b>4</b>Llévate tu basura de regreso a casa.</div>
     </div>
   </div></div>
-  <div class="band" style="padding-top:0"><div class="wrap arriera">
-    <div class="arriera-txt">
-      <h2>La hormiga arriera</h2>
-      <p>Ayuda a la hormiguita a llevar su hoja al hormiguero. Esquiva los charcos y los pinacates, rodea las piedras y viaja por tres hábitats: la zona húmeda, el matorral y la zona muy seca.</p>
-      <p class="nota" style="color:var(--sombra)">Se juega en computadora con las flechas o WASD, y en celular o tableta con los botones o deslizando el dedo.</p>
-    </div>
-    <div id="juego-arriera"></div>
-  </div></div>
-  <div class="band" style="padding-top:0"><div class="wrap juego" id="juego">
-    <div class="silueta" id="j-sil"></div>
-    <div>
-      <h2 style="color:#fff">¿De quién es esta sombra?</h2>
-      <div class="opciones" id="j-op"></div>
-      <p id="j-msg" role="status"></p>
-      <div class="fila"><button type="button" class="btn pri" id="j-sig">Siguiente sombra</button><span id="j-pts" style="font-weight:800;align-self:center"></span></div>
-    </div>
-  </div></div>
   <div class="band" style="padding-top:0"><div class="wrap">
     <h2>Actividades para tu visita</h2>
+    <p style="max-width:60ch;margin:.4em 0 0">Para hacer en el bosque durante tu recorrido, con tu familia o tu grupo.</p>
     <div class="actividades" id="actividades"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>Minijuegos</h2>
+    <p style="max-width:60ch;margin:.4em 0 0">Para jugar antes o después de tu visita. Toca un juego para abrirlo.</p>
+    <div class="mj-iconos" role="list">
+      <button type="button" class="mj-btn" role="listitem" data-mj="arriera" aria-expanded="false" aria-controls="mj-arriera"><span class="mj-ico c-sol"><canvas data-ico="arriera" width="24" height="24"></canvas></span><b>La hormiga arriera</b><small>Lleva la hoja al hormiguero</small></button>
+      <button type="button" class="mj-btn" role="listitem" data-mj="tamiz" aria-expanded="false" aria-controls="mj-tamiz"><span class="mj-ico c-cielo"><canvas data-ico="tamiz" width="16" height="16"></canvas></span><b>Detectives del suelo</b><small>Quita los microplásticos</small></button>
+      <button type="button" class="mj-btn" role="listitem" data-mj="sombras" aria-expanded="false" aria-controls="mj-sombras"><span class="mj-ico c-turq"><svg viewBox="0 0 270 84" fill="currentColor" aria-hidden="true"><use href="#cacomixtle" width="270" height="84"/></svg></span><b>¿De quién es esta sombra?</b><small>Adivina el animal</small></button>
+    </div>
+    <div class="mj-panel" id="mj-arriera" hidden><div class="wrap arriera">
+      <div class="arriera-txt">
+        <h2>La hormiga arriera</h2>
+        <p>Ayuda a la hormiguita a llevar su hoja al hormiguero. Esquiva los charcos y los pinacates, rodea las piedras y viaja por tres hábitats: la zona húmeda, el matorral y la zona muy seca.</p>
+        <p class="nota" style="color:var(--sombra)">Se juega en computadora con las flechas o WASD, y en celular o tableta con los botones o deslizando el dedo.</p>
+      </div>
+      <div id="juego-arriera"></div>
+    </div></div>
+    <div class="mj-panel" id="mj-tamiz" hidden><div class="wrap arriera tamiz-caja">
+      <div class="arriera-txt">
+        <h2>Detectives del suelo</h2>
+        <p>Agita el tamiz, quita la basura de colores y usa el guante para el vidrio. ¡No toques a los animalitos ni las hojas!</p>
+      </div>
+      <div id="juego-tamiz"></div>
+    </div></div>
+    <div class="mj-panel" id="mj-sombras" hidden><div class="wrap juego" id="juego">
+      <div class="silueta" id="j-sil"></div>
+      <div>
+        <h2 style="color:#fff">¿De quién es esta sombra?</h2>
+        <div class="opciones" id="j-op"></div>
+        <p id="j-msg" role="status"></p>
+        <div class="fila"><button type="button" class="btn pri" id="j-sig">Siguiente sombra</button><span id="j-pts" style="font-weight:800;align-self:center"></span></div>
+      </div>
+    </div></div>
   </div></div>
 </section>
 
@@ -416,6 +445,7 @@ dialog form{display:grid;gap:12px;padding:20px}
 <script src="lib/OrbitControls.js"></script>
 <script src="lib/leaflet.js"></script>
 <script src="lib/juego-hormiga.js"></script>
+<script src="lib/juego-tamiz.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -525,7 +555,14 @@ function pintarKids(lista){$('#actividades').innerHTML=lista.length?lista.map((a
   ${Array.isArray(a.pasos)?`<ol>${a.pasos.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>`:''}</article>`}).join('')
   :'<p>Pronto publicaremos actividades.</p>'}
 nuevaPartida();
-if(window.JuegoHormiga)JuegoHormiga.montar(document.getElementById('juego-arriera'));
+/* ---------- Minijuegos desplegables ---------- */
+{const montados={};
+ const montar={arriera:()=>window.JuegoHormiga&&JuegoHormiga.montar($('#juego-arriera')),tamiz:()=>window.JuegoTamiz&&JuegoTamiz.montar($('#juego-tamiz')),sombras:()=>{}};
+ document.querySelectorAll('canvas[data-ico]').forEach(c=>{const x=c.getContext('2d');x.imageSmoothingEnabled=false;
+   const img=c.dataset.ico==='arriera'?window.JuegoHormiga&&JuegoHormiga.sprites.HORMIGA[0]:window.__SPR_TAMIZ&&__SPR_TAMIZ.lombriz[0];if(img)x.drawImage(img,0,0)});
+ document.querySelectorAll('.mj-btn').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.mj,abrir=b.getAttribute('aria-expanded')!=='true';
+   document.querySelectorAll('.mj-btn').forEach(o=>{o.setAttribute('aria-expanded','false');$('#mj-'+o.dataset.mj).hidden=true});
+   if(abrir){b.setAttribute('aria-expanded','true');const p=$('#mj-'+id);p.hidden=false;if(!montados[id]){montar[id]();montados[id]=1}p.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}}))}
 
 /* ---------- Mapa 3D ---------- */
 const Mapa={pendiente:null,listo:false,activo:false};
