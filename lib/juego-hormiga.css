@@ -1,0 +1,19 @@
+.jh{--j-borde:#0d2e2d;max-width:min(440px,max(270px,calc((100dvh - 340px)*.667)));margin:0 auto;font-family:Barlow,system-ui,sans-serif;color:#0d2e2d}
+.jh-hud{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;background:#0d2e2d;color:#eaf6f4;border-radius:14px 14px 0 0;padding:10px 14px;font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.jh-hud b{color:#ffc83d}
+.jh-pantalla{position:relative;border:6px solid var(--j-borde);border-top:0;border-radius:0 0 14px 14px;overflow:hidden;background:#d8b07a;line-height:0;touch-action:none}
+.jh-pantalla canvas{width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;display:block}
+.jh-msg{position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);background:#0d2e2df0;color:#fff;border-radius:12px;padding:14px 16px;display:grid;gap:6px;text-align:center;line-height:1.35;cursor:pointer;border:3px solid #ffc83d}
+.jh-msg[hidden]{display:none}
+.jh-msg b{font:800 22px "Barlow Semi Condensed",Barlow,sans-serif;color:#ffc83d}
+.jh-msg span{font-size:15px}.jh-msg span b{font-size:inherit;color:#fff}
+.jh-msg small{font-size:13px;color:#a8d8d2}
+.jh-pad{display:grid;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(2,56px);gap:8px;justify-content:center;margin:14px 0 6px}
+.jh-pad button{font-size:22px;border-radius:14px;border:0;background:#12a89d;color:#fff;cursor:pointer;min-height:44px;box-shadow:0 4px 0 #0b6e67;touch-action:manipulation;justify-content:center}
+.jh-pad button:active{transform:translateY(3px);box-shadow:0 1px 0 #0b6e67}
+.jh-pad [data-d="0,-1"]{grid-column:2}.jh-pad [data-d="-1,0"]{grid-column:1;grid-row:2}.jh-pad [data-d="0,1"]{grid-column:2;grid-row:2}.jh-pad [data-d="1,0"]{grid-column:3;grid-row:2}
+.jh-ayuda{text-align:center;font-size:13px;color:#4f6466;margin:4px 0 0}
+@media (hover:hover) and (pointer:fine){.jh-pad{grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,46px)}}
+
+.jh-hab{background:#4cc06a;color:#0d2e2d;border-radius:999px;padding:0 10px;font-size:13px;font-weight:800;line-height:22px}
+@media (hover:hover) and (pointer:fine){.jh{max-width:min(460px,max(300px,calc((100dvh - 210px)*.667)))}}
