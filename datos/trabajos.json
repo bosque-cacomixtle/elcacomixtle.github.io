@@ -5,50 +5,66 @@
 "autores": "Ramírez Carrizales, Armando Rayel",
 "anio": 2026,
 "tipo": "Trabajo en curso",
-"resumen": "Evalúa si la hormiga arriera Atta mexicana selecciona plantas con mayor contenido de humedad foliar en el ambiente semiárido del Bosque Escuela. En cinco hormigueros se recolectan hojas de cinco plantas acarreadas por las hormigas y de la planta vecina no acarreada más cercana a cada una (25 pares), y se determina su porcentaje de humedad a partir del peso fresco y el peso seco. Los hormigueros se ubicaron con el GPS de fotografías y video de campo; el círculo alrededor de cada punto indica la incertidumbre estimada. Resultados pendientes.",
+"resumen": "Evalúa si la hormiga arriera Atta mexicana selecciona plantas con mayor contenido de humedad foliar en el ambiente semiárido del Bosque Escuela. En cada hormiguero se recolectan hojas de plantas acarreadas por las hormigas y de la planta vecina no acarreada más cercana (pares), y se determina su porcentaje de humedad a partir del peso fresco y el peso seco. Muestreo del 28 de noviembre de 2026: 8 pares (16 crisoles) en 4 hormigueros activos; un quinto hormiguero (H5) no tenía actividad. La numeración de campo sigue el orden de muestreo; los puntos grises son referencias de registros anteriores. El círculo alrededor de cada punto indica la incertidumbre del GPS. Resultados pendientes.",
 "doi": "",
 "enlace": "",
 "sitios": [
 {
-"E": 290801.2,
-"N": 2450873.4,
-"precision": 2.0,
+"E": 290834.3,
+"N": 2450876.1,
+"precision": 15,
 "nombre": "Hormiguero H1",
-"nota": "2 nov 2026, 9:13 h. Ubicación promediada de 4 fotos (IMG_7497, 7501–7503), ponderada por la precisión GPS de cada una.",
-"foto": "fotos/hormigas/IMG_7497.jpg"
+"nota": "Muestreo 28 nov 2026 · 3 pares. Nido vecino del H1 original (a 33 m). Ubicación: GPS de fotos del 28 nov."
 },
 {
 "E": 290657.4,
 "N": 2450688.0,
-"precision": 5.7,
+"precision": 6,
 "nombre": "Hormiguero H2",
-"nota": "2 nov 2026, 10:51–10:53 h. Ubicación promediada de 6 fotos (IMG_7562–7575), ponderada por la precisión GPS de cada una. Incluye el video del 15 nov 2026 (IMG_8066): su GPS (±31 m) lo ubicaba cruzando la calle, fuera del bosque, así que se asignó al hormiguero más cercano dentro del Bosque Escuela.",
+"nota": "Muestreo 28 nov 2026 · 1 par. Mismo punto registrado el 2 nov (fotos IMG_7562–7575) y video del 15 nov.",
 "foto": "fotos/hormigas/IMG_7575.jpg",
 "video": "fotos/hormigas/h1.mp4"
 },
 {
-"E": 290717.9,
-"N": 2450804.7,
-"precision": 34.1,
+"E": 290532.3,
+"N": 2450616.9,
+"precision": 14,
 "nombre": "Hormiguero H3",
-"nota": "2 nov 2026, 10:57 h. Ubicación promediada de 1 foto (IMG_7578), ponderada por la precisión GPS de cada una.",
-"foto": "fotos/hormigas/IMG_7578.jpg"
+"nota": "Muestreo 28 nov 2026 · 2 pares. Nido nuevo. Ubicación: GPS de fotos del 28 nov."
+},
+{
+"E": 290521.1,
+"N": 2450402.3,
+"precision": 5,
+"nombre": "Hormiguero H4",
+"nota": "Muestreo 28 nov 2026 · 2 pares. Antes H5 del mapa (foto IMG_8028 del 11 nov). Ubicación: GPS de fotos del 28 nov.",
+"foto": "fotos/hormigas/IMG_8028.jpg"
 },
 {
 "E": 290469.2,
 "N": 2450565.9,
-"precision": 8.4,
-"nombre": "Hormiguero H4",
-"nota": "11 nov 2026, 12:01 h. Ubicación promediada de 2 fotos (IMG_8023, 8024), ponderada por la precisión GPS de cada una.",
+"precision": 8,
+"nombre": "Hormiguero H5",
+"nota": "28 nov 2026 · sin actividad, 0 pares. Junto al edificio. Antes H4 del mapa (fotos IMG_8023–8024 del 11 nov).",
 "foto": "fotos/hormigas/IMG_8023.jpg"
 },
 {
-"E": 290535.7,
-"N": 2450353.7,
-"precision": 57.9,
-"nombre": "Hormiguero H5",
-"nota": "11 nov 2026, 12:35 h. Ubicación promediada de 1 foto (IMG_8028), ponderada por la precisión GPS de cada una.",
-"foto": "fotos/hormigas/IMG_8028.jpg"
+"E": 290801.2,
+"N": 2450873.4,
+"precision": 2,
+"referencia": true,
+"nombre": "H1 original (referencia)",
+"nota": "Punto de referencia, no muestreado: no se localizó el 28 nov. Registrado el 2 nov (fotos IMG_7497, 7501–7503).",
+"foto": "fotos/hormigas/IMG_7497.jpg"
+},
+{
+"E": 290717.9,
+"N": 2450804.7,
+"precision": 34,
+"referencia": true,
+"nombre": "H3 anterior (referencia)",
+"nota": "Punto de referencia, no visitado el 28 nov. Registrado el 2 nov (foto IMG_7578).",
+"foto": "fotos/hormigas/IMG_7578.jpg"
 }
 ],
 "fotos": [
