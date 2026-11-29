@@ -5,7 +5,7 @@
 "autores": "Ramírez Carrizales, Armando Rayel",
 "anio": 2026,
 "tipo": "Trabajo en curso",
-"resumen": "Evalúa si la hormiga arriera Atta mexicana selecciona plantas con mayor contenido de humedad foliar en el ambiente semiárido del Bosque Escuela. En cada hormiguero se recolectan pares de hojas: una acarreada por las hormigas y otra de la planta vecina no acarreada más cercana, y se determina su porcentaje de humedad a partir del peso fresco y el peso seco. Muestreo del 28 de noviembre de 2026: 8 pares (16 crisoles) en 4 hormigueros activos; un quinto hormiguero no tenía actividad. Coordenadas WGS 84 / UTM 14 N tomadas con GPS; el círculo alrededor de cada punto indica la precisión estimada. Resultados pendientes.",
+"resumen": "Evalúa si la hormiga arriera Atta mexicana selecciona plantas con mayor contenido de humedad foliar en el ambiente semiárido del Bosque Escuela. El 28 de noviembre de 2026 se colectaron 8 pares de plantas (una acarreada por las hormigas y su vecina no acarreada), 16 crisoles en total, en 4 hormigueros activos; un quinto hormiguero no tenía actividad. Se determina el porcentaje de humedad a partir del peso fresco y el peso seco. Los hormigueros llevan la numeración de campo (orden de muestreo); coordenadas WGS 84 / UTM 14 N, y el círculo alrededor de cada punto indica la precisión del GPS. Resultados pendientes.",
 "doi": "",
 "enlace": "",
 "sitios": [
@@ -14,15 +14,16 @@
 "N": 2450876.1,
 "precision": 15,
 "nombre": "Hormiguero H1",
-"nota": "Muestreo del 28 nov 2026. 3 pares de hojas (acarreada / no acarreada). Nido vecino del H1 original, a 33 m. Ubicación: GPS de las fotos del 28 nov."
+"nota": "Muestreo del 28 nov 2026, 12:05–12:48 h. 3 pares de plantas. Ubicación promediada de 9 fotos de campo (IMG_8287–8316), ponderada por la precisión GPS.",
+"foto": "fotos/hormigas/IMG_8300.jpg"
 },
 {
 "E": 290657.4,
 "N": 2450688.0,
 "precision": 6,
 "nombre": "Hormiguero H2",
-"nota": "Muestreo del 28 nov 2026. 1 par de hojas. Mismo punto registrado el 2 nov.",
-"foto": "fotos/hormigas/IMG_7575.jpg",
+"nota": "Muestreo del 28 nov 2026, 13:02–13:08 h. 1 par de plantas: las hormigas solo cortaban parra virgen (Parthenocissus). Ubicación promediada de 6 fotos (IMG_7562–7575), ponderada por la precisión GPS.",
+"foto": "fotos/hormigas/IMG_8321.jpg",
 "video": "fotos/hormigas/h1.mp4"
 },
 {
@@ -30,22 +31,23 @@
 "N": 2450616.9,
 "precision": 14,
 "nombre": "Hormiguero H3",
-"nota": "Muestreo del 28 nov 2026. 2 pares de hojas. Nido nuevo. Ubicación: GPS de las fotos del 28 nov."
+"nota": "Muestreo del 28 nov 2026, 13:30–13:44 h. 2 pares de plantas. Ubicación promediada de 7 fotos de campo (IMG_8329–8346), ponderada por la precisión GPS.",
+"foto": "fotos/hormigas/IMG_8329.jpg"
 },
 {
 "E": 290521.1,
 "N": 2450402.3,
 "precision": 5,
 "nombre": "Hormiguero H4",
-"nota": "Muestreo del 28 nov 2026. 2 pares de hojas. Ubicación: GPS de las fotos del 28 nov.",
-"foto": "fotos/hormigas/IMG_8028.jpg"
+"nota": "Muestreo del 28 nov 2026, 14:01–14:11 h. 2 pares de plantas. Ubicación promediada de 5 fotos de campo (IMG_8348–8358), ponderada por la precisión GPS.",
+"foto": "fotos/hormigas/IMG_8357.jpg"
 },
 {
 "E": 290469.2,
 "N": 2450565.9,
 "precision": 8,
 "nombre": "Hormiguero H5",
-"nota": "Muestreo del 28 nov 2026. Sin actividad al momento del muestreo (0 pares). Junto al edificio.",
+"nota": "Junto al edificio. Sin actividad el 28 nov 2026 (~14:30 h); sin muestras.",
 "foto": "fotos/hormigas/IMG_8023.jpg"
 }
 ],
