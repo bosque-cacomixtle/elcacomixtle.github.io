@@ -5,7 +5,7 @@
 "autores": "Ramírez Carrizales, Armando Rayel",
 "anio": 2026,
 "tipo": "Trabajo en curso",
-"resumen": "Evalúa si la hormiga arriera Atta mexicana selecciona plantas con mayor contenido de humedad foliar en el ambiente semiárido del Bosque Escuela. El 28 de noviembre de 2026 se colectaron 8 pares de plantas (una acarreada por las hormigas y su vecina no acarreada), 16 crisoles en total, en 4 hormigueros activos; un quinto hormiguero no tenía actividad. Se determina el porcentaje de humedad a partir del peso fresco y el peso seco. Los hormigueros llevan la numeración de campo (orden de muestreo); coordenadas WGS 84 / UTM 14 N, y el círculo alrededor de cada punto indica la precisión del GPS. Resultados pendientes.",
+"resumen": "Evalúa si la hormiga arriera Atta mexicana selecciona plantas con mayor contenido de humedad foliar en el ambiente semiárido del Bosque Escuela. El 28 de noviembre de 2026 se colectaron 8 pares de plantas (una acarreada por las hormigas y su vecina no acarreada), 16 crisoles en total, en 4 hormigueros activos. Se determina el porcentaje de humedad a partir del peso fresco y el peso seco. Los hormigueros llevan la numeración de campo (orden de muestreo); coordenadas WGS 84 / UTM 14 N, y el círculo alrededor de cada punto indica la precisión del GPS. Resultados pendientes.",
 "doi": "",
 "enlace": "",
 "sitios": [
@@ -27,11 +27,11 @@
 "video": "fotos/hormigas/h1.mp4"
 },
 {
-"E": 290532.3,
-"N": 2450616.9,
-"precision": 14,
+"E": 290612.1,
+"N": 2450633.0,
+"precision": 10,
 "nombre": "Hormiguero H3",
-"nota": "Muestreo del 28 nov 2026, 13:30–13:44 h. 2 pares de plantas. Ubicación promediada de 7 fotos de campo (IMG_8329–8346), ponderada por la precisión GPS.",
+"nota": "Muestreo del 28 nov 2026, 13:30–13:44 h. 2 pares de plantas. Nido nuevo, en el borde del arbolado al sureste del estacionamiento, unos 70 m al suroeste de H2. Ubicación marcada por el recolector sobre el mapa; el GPS de las fotos de este nido (IMG_8329–8346) la desplazaba unos 80 m al oeste, probablemente por la cobertura de árboles y edificios.",
 "foto": "fotos/hormigas/IMG_8329.jpg"
 },
 {
@@ -41,14 +41,6 @@
 "nombre": "Hormiguero H4",
 "nota": "Muestreo del 28 nov 2026, 14:01–14:11 h. 2 pares de plantas. Ubicación promediada de 5 fotos de campo (IMG_8348–8358), ponderada por la precisión GPS.",
 "foto": "fotos/hormigas/IMG_8357.jpg"
-},
-{
-"E": 290469.2,
-"N": 2450565.9,
-"precision": 8,
-"nombre": "Hormiguero H5",
-"nota": "Junto al edificio. Sin actividad el 28 nov 2026 (~14:30 h); sin muestras.",
-"foto": "fotos/hormigas/IMG_8023.jpg"
 }
 ],
 "fotos": [
