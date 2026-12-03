@@ -606,29 +606,19 @@ function pintarKids(lista){$('#actividades').innerHTML=lista.length?lista.map((a
   :'<p>Pronto publicaremos actividades.</p>'}
 nuevaPartida();
 /* ---------- Encuesta (envía a Google Forms) ---------- */
-{const ENC={
-  pre:{form:'1FAIpQLSdJbKE06EvZGt_4P-AjhcsfiYzF6aJK58LO-addTTxALJOW_Q',nombre:'entry.1314768347',edad:'entry.1086923004',codigo:'entry.1843333757',pagina:'0,1',
-    preg:[['entry.211442708','Considero que las áreas verdes urbanas son indispensables para el bienestar físico y mental de las personas.'],
-      ['entry.57843664','Siento un vínculo emocional y de respeto profundo hacia los espacios naturales y su biodiversidad.'],
-      ['entry.59642297','Percibo desde el exterior que este bosque-escuela se encuentra en buen estado de conservación natural.'],
-      ['entry.52578665','Considero que este espacio natural está libre de deterioro humano o contaminación natural.'],
-      ['entry.1827015999','Visitar un bosque-escuela aporta aprendizajes ecológicos distintos a los de un parque.'],
-      ['entry.941172902','Tengo conocimientos claros sobre la importancia de la flora y fauna local que habita en este entorno.'],
-      ['entry.1692246103','Comprendo cómo mis acciones individuales (pisoteo, ruido, residuos) impactan directamente en el equilibrio del bosque.'],
-      ['entry.64809650','Asumo que mantener conservada esta área verde es responsabilidad directa de cada visitante y no solo de las autoridades.'],
-      ['entry.470741265','La educación ambiental es la herramienta principal para lograr que la gente respete las zonas verdes.'],
-      ['entry.1799942370','Vengo con la disposición de observar, aprender y respetar las normas ecológicas del bosque-escuela.']]},
-  post:{form:'1FAIpQLSf2msMeed12V9XG8DXW76jBvVAeCk_c9BIC8Wa4gPSLBli1aw',nombre:'entry.1880293608',edad:'entry.1020876588',codigo:'entry.1689632472',pagina:'0,1',
-    preg:[['entry.696215573','El recorrido de hoy aumentó mi valoración sobre la importancia de proteger las áreas verdes urbanas.'],
-      ['entry.833581226','La experiencia dentro del bosque-escuela fortaleció mi conexión personal y bienestar con la naturaleza.'],
-      ['entry.2024569600','Después de recorrerlo, considero que el bosque-escuela presenta un buen estado de conservación natural.'],
-      ['entry.1741514826','Durante mi recorrido noté menos impacto humano y deterioro del que imaginaba antes de entrar.'],
-      ['entry.2097018568','Este bosque-escuela cumple eficazmente con su función de educar y sensibilizar sobre el medio ambiente.'],
-      ['entry.371090137','Durante mi visita adquirí nuevos conocimientos o reflexiones sobre la flora, fauna y ecología del lugar.'],
-      ['entry.1983596824','El bosque-escuela cuenta con suficiente señalética e información educativa visual para orientar al visitante.'],
-      ['entry.350231666','Mi recorrido me hizo más consciente de la corresponsabilidad que tenemos los ciudadanos en el cuidado de este espacio.'],
-      ['entry.156954028','Considero necesario implementar más talleres, recorridos guiados o actividades de educación ambiental aquí.'],
-      ['entry.1531926123','Me retiro más motivado/a a participar activamente en acciones de conservación y cuidado de las zonas verdes.']]}};
+{const PREG=[['entry.211442708','Considero que las áreas verdes urbanas son indispensables para el bienestar físico y mental de las personas.'],
+      ['entry.57843664','Siento una conexión emocional con los espacios naturales y su biodiversidad.'],
+      ['entry.59642297','Considero que el Bosque Escuela El Cacomixtle se encuentra en buen estado de conservación.'],
+      ['entry.52578665','Considero que el Bosque Escuela está libre de contaminación por residuos (basura, plásticos, escombro).'],
+      ['entry.1827015999','Considero que el Bosque Escuela está libre de deterioro causado por actividades humanas (pisoteo, brechas, construcciones).'],
+      ['entry.941172902','Conozco la importancia de la flora y la fauna local que habita en el Bosque Escuela.'],
+      ['entry.1692246103','Comprendo cómo mis acciones individuales (pisoteo, ruido, residuos) afectan el equilibrio del bosque.'],
+      ['entry.64809650','Considero que conservar esta área verde es responsabilidad de cada visitante, y no solo de las autoridades.'],
+      ['entry.470741265','Considero que la educación ambiental es una herramienta importante para que las personas respeten las áreas verdes.'],
+      ['entry.1799942370','Estoy dispuesto(a) a seguir las normas ecológicas del Bosque Escuela durante mis visitas.']];
+ /* Las dos partes usan el MISMO formulario; el momento se distingue en el campo Código (BE-XXXXXX-ANTES / -DESPUES) */
+ const BASE={form:'1FAIpQLSdJbKE06EvZGt_4P-AjhcsfiYzF6aJK58LO-addTTxALJOW_Q',nombre:'entry.1314768347',edad:'entry.1086923004',codigo:'entry.1843333757',pagina:'0,1',preg:PREG};
+ const ENC={pre:{...BASE,momento:'ANTES'},post:{...BASE,momento:'DESPUES'}};
  const ETQ=['Totalmente en desacuerdo','En desacuerdo','Ni de acuerdo ni en desacuerdo','De acuerdo','Totalmente de acuerdo'];
  const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
  function codigo(){let c=ls.get('enc-codigo');if(!c){const a='ABCDEFGHJKMNPQRSTUVWXYZ23456789';c='BE-';const r=crypto.getRandomValues(new Uint8Array(6));r.forEach(n=>c+=a[n%a.length]);ls.set('enc-codigo',c)}return c}
@@ -648,7 +638,7 @@ nuevaPartida();
    if(st.paso===-1){caja.innerHTML=`<form class="enc-datos" id="enc-f"><h3>Tus datos</h3>
      <label>Nombre<input name="nombre" required autocomplete="name" value="${esc(st.nombre)}"></label>
      <label>Edad<input name="edad" required type="number" inputmode="numeric" min="5" max="110" value="${esc(st.edad)}"></label>
-     <p class="nota" style="margin:0">Después verás ${n} afirmaciones. Marca del 1 al 5 qué tan de acuerdo estás con cada una.</p>
+     <p class="nota" style="margin:0">${st.k==='pre'?'<b>Antes de iniciar tu recorrido</b>':'<b>Ahora que terminaste tu recorrido</b>'}, indica del 1 al 5 qué tan de acuerdo estás con ${n} afirmaciones. ${st.k==='post'?'Son las mismas de la parte 1: responde según lo que piensas ahora.':''}</p>
      <div><button type="submit" class="btn pri">Empezar</button></div></form>`;
      $('#enc-f').addEventListener('submit',e=>{e.preventDefault();const f=e.target;st.nombre=f.nombre.value.trim();st.edad=f.edad.value.trim();if(!st.nombre||!st.edad)return;ls.set('enc-datos',JSON.stringify({nombre:st.nombre,edad:st.edad}));st.paso=0;pintar()});return}
    if(st.paso>=n){enviar();return}
@@ -661,7 +651,7 @@ nuevaPartida();
  let enviando=false;
  async function enviar(){if(enviando)return;enviando=true;const C=ENC[st.k];
    caja.innerHTML='<div class="enc-fin"><div class="ok">⏳</div><h3>Enviando tus respuestas…</h3></div>';
-   const p=new URLSearchParams();p.append(C.nombre,st.nombre);p.append(C.edad,st.edad);C.preg.forEach(([e],i)=>p.append(e,String(st.resp[i])));p.append(C.codigo,codigo());p.append('pageHistory',C.pagina);
+   const p=new URLSearchParams();p.append(C.nombre,st.nombre);p.append(C.edad,st.edad);C.preg.forEach(([e],i)=>p.append(e,String(st.resp[i])));p.append(C.codigo,codigo()+'-'+C.momento);p.append('pageHistory',C.pagina);
    try{await fetch(`https://docs.google.com/forms/d/e/${C.form}/formResponse`,{method:'POST',mode:'no-cors',body:p});
      ls.set('enc-'+st.k+'-enviada',new Date().toISOString());estados();
      caja.innerHTML=`<div class="enc-fin"><div class="ok">🌿</div><h3>¡Gracias! Tus respuestas se enviaron.</h3>
