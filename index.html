@@ -198,6 +198,26 @@ code{overflow-wrap:anywhere}
 .mj-panel{margin-top:22px;scroll-margin-top:80px}.mj-panel[hidden]{display:none}
 .arriera.tamiz-caja{background:#8fd0fb}
 @media(max-width:640px){.mj-iconos{grid-template-columns:minmax(0,1fr)}.mj-btn{grid-template-columns:72px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;column-gap:14px}.mj-ico{width:72px;height:72px;grid-row:span 2}.mj-ico canvas{width:48px;height:48px}.mj-ico svg{width:54px}}
+.enc-tarjetas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.enc-tar{display:grid;justify-items:start;text-align:left;gap:4px;padding:20px;border-radius:20px;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;min-height:0;line-height:1.25;cursor:pointer}
+.enc-tar b{font:800 22px/1.1 "Barlow Semi Condensed",Barlow,sans-serif}.enc-tar small{font-size:14px;color:var(--mute);font-weight:600}
+.enc-num{width:40px;height:40px;border-radius:50%;background:var(--turq);color:#fff;display:grid;place-items:center;font:800 20px/1 "Barlow Semi Condensed",sans-serif;margin-bottom:6px}
+.enc-tar[aria-current=true]{border-color:var(--coral);background:var(--t-coral)}.enc-tar.hecha .enc-num{background:var(--hoja)}.enc-tar.bloq{opacity:.55}
+.enc-caja{margin-top:22px;background:var(--panel);border-radius:22px;padding:clamp(18px,4vw,36px);max-width:720px;scroll-margin-top:80px}
+.enc-barra{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:8px}.enc-barra i{display:block;height:100%;background:var(--turq);transition:width .3s}
+.enc-paso{font-size:14px;font-weight:700;color:var(--mute)}
+.enc-preg{font:700 clamp(21px,3vw,26px)/1.3 Barlow,sans-serif;margin:14px 0 20px;min-height:3.9em}
+.enc-esc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.enc-esc button{min-height:64px;padding:6px 2px;border-radius:14px;font:800 24px/1 "Barlow Semi Condensed",sans-serif;justify-content:center;flex-direction:column;gap:4px;border-width:2px}
+.enc-esc button small{font:600 11px/1.15 Barlow,sans-serif;color:var(--mute)}
+.enc-esc button[aria-pressed=true]{background:var(--turq);border-color:var(--turq);color:#fff}.enc-esc button[aria-pressed=true] small{color:#eafaf8}
+.enc-ext{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-weight:600;margin-top:8px}
+.enc-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.enc-datos{display:grid;gap:14px;max-width:420px}
+.enc-fin{text-align:center;display:grid;gap:10px;justify-items:center}.enc-fin .ok{font-size:54px;line-height:1}
+.enc-codigo{font:800 26px/1 "Barlow Semi Condensed",sans-serif;letter-spacing:.08em;background:var(--bg);border:2px dashed var(--turq);border-radius:12px;padding:10px 16px}
+.enc-err{color:var(--link);font-weight:700}
+@media(max-width:600px){.enc-tarjetas{grid-template-columns:minmax(0,1fr)}.enc-esc button small{display:none}}
 .arriera{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;background:var(--sol);color:var(--sombra);border-radius:24px;padding:clamp(18px,3vw,36px)}
 .arriera-txt p{font-size:17px;font-weight:600;max-width:34em}
 @media(max-width:820px){.arriera{grid-template-columns:minmax(0,1fr)}}
@@ -234,7 +254,7 @@ dialog form{display:grid;gap:12px;padding:20px}
 <header><div class="wrap">
   <a class="marca" href="#inicio"><svg width="64" height="20" viewBox="0 0 270 84" fill="currentColor"><use href="#cacomixtle" width="270" height="84"/></svg><span><small>Bosque Escuela</small><b>El Cacomixtle</b></span></a>
   <nav aria-label="Menú principal">
-    <a href="#inicio">Inicio</a><a href="#mapa">Mapa 3D</a><a href="#repositorio">Repositorio</a><a href="#novedades">Novedades</a><a href="#kids" class="kids">Kids</a><a href="#contacto">Contacto</a>
+    <a href="#inicio">Inicio</a><a href="#mapa">Mapa 3D</a><a href="#repositorio">Repositorio</a><a href="#novedades">Novedades</a><a href="#kids" class="kids">Kids</a><a href="#encuesta">Encuesta</a><a href="#contacto">Contacto</a>
   </nav>
 </div></header>
 
@@ -415,6 +435,18 @@ dialog form{display:grid;gap:12px;padding:20px}
   </div></div>
 </section>
 
+<!-- ========== ENCUESTA ========== -->
+<section id="v-encuesta" class="vista band" hidden><div class="wrap enc">
+  <h2>Encuesta del recorrido</h2>
+  <p style="max-width:60ch">Queremos conocer cómo percibes los espacios naturales como el Bosque Escuela. Responde la primera parte <b>antes</b> de empezar el recorrido y la segunda <b>al terminar</b>. Toma unos 2 minutos.</p>
+  <div class="enc-tarjetas">
+    <button type="button" class="enc-tar" data-enc="pre"><span class="enc-num">1</span><b>Antes del recorrido</b><small class="enc-est" data-est="pre"></small></button>
+    <button type="button" class="enc-tar" data-enc="post"><span class="enc-num">2</span><b>Al terminar el recorrido</b><small class="enc-est" data-est="post"></small></button>
+  </div>
+  <div class="enc-caja" id="enc-caja" hidden></div>
+  <p class="nota" style="margin-top:18px">Tus respuestas se envían al equipo que realiza la encuesta y se usan con fines académicos. Solo se puede responder una vez por dispositivo.</p>
+</div></section>
+
 <!-- ========== CONTACTO ========== -->
 <section id="v-contacto" class="vista band" hidden><div class="wrap">
   <h2>Contacto</h2>
@@ -506,7 +538,7 @@ fetch('datos/curvas.svg').then(r=>r.text()).then(t=>{
 }).catch(()=>{});
 
 /* ---------- Navegación ---------- */
-const VISTAS=['inicio','mapa','repositorio','novedades','kids','contacto'];
+const VISTAS=['inicio','mapa','repositorio','novedades','kids','encuesta','contacto'];
 function ruta(){let v=location.hash.slice(1);if(v==='informacion')v='inicio';if(v==='anuncios')v='novedades';if(!VISTAS.includes(v))v='inicio';
   VISTAS.forEach(n=>{$('#v-'+n).hidden=n!==v});
   document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
@@ -573,6 +605,69 @@ function pintarKids(lista){$('#actividades').innerHTML=lista.length?lista.map((a
   ${Array.isArray(a.pasos)?`<ol>${a.pasos.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>`:''}</article>`}).join('')
   :'<p>Pronto publicaremos actividades.</p>'}
 nuevaPartida();
+/* ---------- Encuesta (envía a Google Forms) ---------- */
+{const ENC={
+  pre:{form:'1FAIpQLSdJbKE06EvZGt_4P-AjhcsfiYzF6aJK58LO-addTTxALJOW_Q',nombre:'entry.1314768347',edad:'entry.1086923004',codigo:'entry.1843333757',pagina:'0,1',
+    preg:[['entry.211442708','Considero que las áreas verdes urbanas son indispensables para el bienestar físico y mental de las personas.'],
+      ['entry.57843664','Siento un vínculo emocional y de respeto profundo hacia los espacios naturales y su biodiversidad.'],
+      ['entry.59642297','Percibo desde el exterior que este bosque-escuela se encuentra en buen estado de conservación natural.'],
+      ['entry.52578665','Considero que este espacio natural está libre de deterioro humano o contaminación natural.'],
+      ['entry.1827015999','Visitar un bosque-escuela aporta aprendizajes ecológicos distintos a los de un parque.'],
+      ['entry.941172902','Tengo conocimientos claros sobre la importancia de la flora y fauna local que habita en este entorno.'],
+      ['entry.1692246103','Comprendo cómo mis acciones individuales (pisoteo, ruido, residuos) impactan directamente en el equilibrio del bosque.'],
+      ['entry.64809650','Asumo que mantener conservada esta área verde es responsabilidad directa de cada visitante y no solo de las autoridades.'],
+      ['entry.470741265','La educación ambiental es la herramienta principal para lograr que la gente respete las zonas verdes.'],
+      ['entry.1799942370','Vengo con la disposición de observar, aprender y respetar las normas ecológicas del bosque-escuela.']]},
+  post:null /* se activará cuando esté listo el formulario de después del recorrido */};
+ const ETQ=['Totalmente en desacuerdo','En desacuerdo','Ni de acuerdo ni en desacuerdo','De acuerdo','Totalmente de acuerdo'];
+ const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+ function codigo(){let c=ls.get('enc-codigo');if(!c){const a='ABCDEFGHJKMNPQRSTUVWXYZ23456789';c='BE-';const r=crypto.getRandomValues(new Uint8Array(6));r.forEach(n=>c+=a[n%a.length]);ls.set('enc-codigo',c)}return c}
+ const hecha=k=>!!ls.get('enc-'+k+'-enviada');
+ const caja=$('#enc-caja');let cur=null,st=null;
+ function estados(){['pre','post'].forEach(k=>{const b=document.querySelector(`.enc-tar[data-enc=${k}]`),e=document.querySelector(`[data-est=${k}]`);
+   b.classList.toggle('hecha',hecha(k));const bloq=k==='post'&&(!ENC.post||!hecha('pre'));b.classList.toggle('bloq',bloq&&!hecha(k));
+   e.textContent=hecha(k)?'✓ Respondida, ¡gracias!':k==='pre'?'10 afirmaciones · 2 minutos':!ENC.post?'Disponible próximamente':!hecha('pre')?'Primero responde la parte 1':'10 afirmaciones · 2 minutos';
+   b.setAttribute('aria-current',cur===k)})}
+ function abrir(k){cur=k;estados();caja.hidden=false;
+   if(hecha(k)){caja.innerHTML=`<div class="enc-fin"><div class="ok">✅</div><h3>Ya respondiste esta parte en este dispositivo</h3><p>Tu código: <span class="enc-codigo">${esc(codigo())}</span></p></div>`;return}
+   if(k==='post'&&!ENC.post){caja.innerHTML='<p>La encuesta de después del recorrido estará disponible pronto.</p>';return}
+   if(k==='post'&&!hecha('pre')){caja.innerHTML='<p>Primero responde la parte 1, <b>antes del recorrido</b>.</p><button type="button" class="btn pri" data-ir-enc="pre">Ir a la parte 1</button>';return}
+   const g=ls.get('enc-datos');let d={};try{d=JSON.parse(g||'{}')}catch(e){}
+   st={k,paso:-1,resp:Array(ENC[k].preg.length).fill(null),nombre:d.nombre||'',edad:d.edad||''};pintar();caja.scrollIntoView({block:'start',behavior:'smooth'})}
+ function pintar(){const C=ENC[st.k],n=C.preg.length;
+   if(st.paso===-1){caja.innerHTML=`<form class="enc-datos" id="enc-f"><h3>Tus datos</h3>
+     <label>Nombre<input name="nombre" required autocomplete="name" value="${esc(st.nombre)}"></label>
+     <label>Edad<input name="edad" required type="number" inputmode="numeric" min="5" max="110" value="${esc(st.edad)}"></label>
+     <p class="nota" style="margin:0">Después verás ${n} afirmaciones. Marca del 1 al 5 qué tan de acuerdo estás con cada una.</p>
+     <div><button type="submit" class="btn pri">Empezar</button></div></form>`;
+     $('#enc-f').addEventListener('submit',e=>{e.preventDefault();const f=e.target;st.nombre=f.nombre.value.trim();st.edad=f.edad.value.trim();if(!st.nombre||!st.edad)return;ls.set('enc-datos',JSON.stringify({nombre:st.nombre,edad:st.edad}));st.paso=0;pintar()});return}
+   if(st.paso>=n){enviar();return}
+   const i=st.paso,v=st.resp[i];
+   caja.innerHTML=`<div class="enc-barra"><i style="width:${i/n*100}%"></i></div><div class="enc-paso">Afirmación ${i+1} de ${n}</div>
+     <p class="enc-preg">${esc(C.preg[i][1])}</p>
+     <div class="enc-esc" role="group" aria-label="Qué tan de acuerdo estás">${ETQ.map((t,j)=>`<button type="button" data-v="${j+1}" aria-pressed="${v===j+1}" aria-label="${j+1}: ${t}">${j+1}<small>${t}</small></button>`).join('')}</div>
+     <div class="enc-ext"><span>1 = Totalmente en desacuerdo</span><span>5 = Totalmente de acuerdo</span></div>
+     <div class="enc-nav"><button type="button" class="btn" id="enc-atras">← Atrás</button>${v?`<button type="button" class="btn pri" id="enc-sig">${i===n-1?'Enviar respuestas':'Siguiente →'}</button>`:''}</div>`}
+ let enviando=false;
+ async function enviar(){if(enviando)return;enviando=true;const C=ENC[st.k];
+   caja.innerHTML='<div class="enc-fin"><div class="ok">⏳</div><h3>Enviando tus respuestas…</h3></div>';
+   const p=new URLSearchParams();p.append(C.nombre,st.nombre);p.append(C.edad,st.edad);C.preg.forEach(([e],i)=>p.append(e,String(st.resp[i])));p.append(C.codigo,codigo());p.append('pageHistory',C.pagina);
+   try{await fetch(`https://docs.google.com/forms/d/e/${C.form}/formResponse`,{method:'POST',mode:'no-cors',body:p});
+     ls.set('enc-'+st.k+'-enviada',new Date().toISOString());estados();
+     caja.innerHTML=`<div class="enc-fin"><div class="ok">🌿</div><h3>¡Gracias! Tus respuestas se enviaron.</h3>
+       <p>${st.k==='pre'?'Disfruta tu recorrido. Al terminar, vuelve aquí para responder la parte 2.':'¡Gracias por visitar el Bosque Escuela El Cacomixtle!'}</p>
+       <p>Tu código: <span class="enc-codigo">${esc(codigo())}</span></p><p class="nota">Guárdalo por si respondes la parte 2 desde otro dispositivo.</p></div>`}
+   catch(e){caja.innerHTML='<div class="enc-fin"><div class="ok">📶</div><h3>No se pudo enviar</h3><p class="enc-err">Revisa tu conexión a internet e intenta de nuevo. Tus respuestas siguen guardadas en esta pantalla.</p><button type="button" class="btn pri" id="enc-reint">Intentar de nuevo</button></div>'}
+   enviando=false}
+ caja.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+   if(b.dataset.irEnc){abrir(b.dataset.irEnc);return}
+   if(b.id==='enc-reint'){enviar();return}
+   if(!st)return;
+   if(b.dataset.v){st.resp[st.paso]=+b.dataset.v;pintar();setTimeout(()=>{if(st&&st.resp[st.paso]===+b.dataset.v&&st.paso<ENC[st.k].preg.length-1){st.paso++;pintar()}},250);return}
+   if(b.id==='enc-atras'){st.paso--;pintar();return}
+   if(b.id==='enc-sig'){st.paso++;pintar()}});
+ document.querySelectorAll('.enc-tar').forEach(b=>b.addEventListener('click',()=>abrir(b.dataset.enc)));
+ estados()}
 /* ---------- Minijuegos desplegables ---------- */
 {const montados={};
  const montar={arriera:()=>window.JuegoHormiga&&JuegoHormiga.montar($('#juego-arriera')),tamiz:()=>window.JuegoTamiz&&JuegoTamiz.montar($('#juego-tamiz')),sombras:()=>{}};
