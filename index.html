@@ -618,7 +618,17 @@ nuevaPartida();
       ['entry.64809650','Asumo que mantener conservada esta área verde es responsabilidad directa de cada visitante y no solo de las autoridades.'],
       ['entry.470741265','La educación ambiental es la herramienta principal para lograr que la gente respete las zonas verdes.'],
       ['entry.1799942370','Vengo con la disposición de observar, aprender y respetar las normas ecológicas del bosque-escuela.']]},
-  post:null /* se activará cuando esté listo el formulario de después del recorrido */};
+  post:{form:'1FAIpQLSf2msMeed12V9XG8DXW76jBvVAeCk_c9BIC8Wa4gPSLBli1aw',nombre:'entry.1880293608',edad:'entry.1020876588',codigo:'entry.1689632472',pagina:'0,1',
+    preg:[['entry.696215573','El recorrido de hoy aumentó mi valoración sobre la importancia de proteger las áreas verdes urbanas.'],
+      ['entry.833581226','La experiencia dentro del bosque-escuela fortaleció mi conexión personal y bienestar con la naturaleza.'],
+      ['entry.2024569600','Después de recorrerlo, considero que el bosque-escuela presenta un buen estado de conservación natural.'],
+      ['entry.1741514826','Durante mi recorrido noté menos impacto humano y deterioro del que imaginaba antes de entrar.'],
+      ['entry.2097018568','Este bosque-escuela cumple eficazmente con su función de educar y sensibilizar sobre el medio ambiente.'],
+      ['entry.371090137','Durante mi visita adquirí nuevos conocimientos o reflexiones sobre la flora, fauna y ecología del lugar.'],
+      ['entry.1983596824','El bosque-escuela cuenta con suficiente señalética e información educativa visual para orientar al visitante.'],
+      ['entry.350231666','Mi recorrido me hizo más consciente de la corresponsabilidad que tenemos los ciudadanos en el cuidado de este espacio.'],
+      ['entry.156954028','Considero necesario implementar más talleres, recorridos guiados o actividades de educación ambiental aquí.'],
+      ['entry.1531926123','Me retiro más motivado/a a participar activamente en acciones de conservación y cuidado de las zonas verdes.']]}};
  const ETQ=['Totalmente en desacuerdo','En desacuerdo','Ni de acuerdo ni en desacuerdo','De acuerdo','Totalmente de acuerdo'];
  const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
  function codigo(){let c=ls.get('enc-codigo');if(!c){const a='ABCDEFGHJKMNPQRSTUVWXYZ23456789';c='BE-';const r=crypto.getRandomValues(new Uint8Array(6));r.forEach(n=>c+=a[n%a.length]);ls.set('enc-codigo',c)}return c}
