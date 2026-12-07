@@ -328,7 +328,7 @@
 },
 {
 "id": "suelos-nativos-invasores",
-"titulo": "Factores físicos, químicos y biológicos de suelos asociados a árboles nativos e invasores de ecosistemas urbanos en San Luis Potosí",
+"titulo": "Caracterización de factores físicos, químicos y biológicos de suelos asociados a árboles nativos e invasores de ecosistemas urbanos en San Luis Potosí, S.L.P.",
 "autores": "Medrano Vázquez, Mario Fabrizio",
 "zona": "5 sitios con 3 réplicas y 4 submuestras cada uno, bajo árboles nativos e introducidos. En su mapa aparecen 5 puntos verdes (parte norte) y 5 rojos (parte sur).",
 "resumen": "Compara el suelo bajo plantas nativas e invasoras: pH, temperatura, humedad, contenido de agua, textura y potencial de actividad nitrogenasa (fijación de nitrógeno). Los resultados indican que las plantas nativas se asocian a suelos con mejor retención de agua y mayor capacidad de fijar nitrógeno. Faltan estudios microbianos, enzimáticos y de nutrientes para completar el perfil.",
@@ -413,7 +413,7 @@
 },
 {
 "id": "ovitrampas-mosquitos",
-"titulo": "Oviposición de mosquitos en ovitrampas con agua pluvial y residual del Bosque Escuela Cacomixtle",
+"titulo": "Evaluación de la oviposición de mosquitos en ovitrampas en cuerpos de agua pluvial y residual del Bosque Escuela Cacomixtle",
 "autores": "Vélez Revilla, Ivanna Paulina",
 "zona": "11 pares de ovitrampas (agua pluvial / agua residual) distribuidos en el bosque; dos muestreos: 18–25 de noviembre y 29 de noviembre–4 de diciembre de 2026. Su mapa usa otra imagen de fondo y es muy pequeño para ubicar las trampas con confianza; faltan sus coordenadas.",
 "resumen": "Compara la presencia de estadios inmaduros de mosquitos en ovitrampas con agua de lluvia y con agua residual, midiendo pH, temperatura, conductividad y sólidos disueltos. Se registraron 18 larvas (8 en agua pluvial y 10 en residual), sin diferencias significativas. El agua residual tuvo más sólidos disueltos y conductividad, pero no se relacionaron con la abundancia larval.",
@@ -427,7 +427,7 @@
 },
 {
 "id": "dieta-zorra-gris",
-"titulo": "Dieta de la zorra gris y presencia de plásticos en sus heces dentro del Bosque Escuela El Cacomixtle",
+"titulo": "Dieta de la zorra gris y presencia de plásticos en sus heces dentro del Bosque Escuela El Cacomixtle, SLP.",
 "autores": "Martínez Santos, Karla Azucena",
 "curso": "Fundamentos de Ecología y Cambio Ambiental Global (Maestría en Ciencias Ambientales, IPICYT)",
 "zona": "Recorrido fijo con 4 sitios de heces frecuentes: puente atrás de la escuela de música (30 heces), camino atrás de la escuela (18), camino de entrada al IPICYT (14) y atrás del IMPLAN (13); 9, 10, 16 y 17 de octubre de 2026.",
@@ -470,7 +470,7 @@
 },
 {
 "id": "material-particulado-foliar",
-"titulo": "Variación y atenuación espacial de la carga foliar de material particulado en el Bosque Escuela Cacomixtle",
+"titulo": "Variación y atenuación espacial de la carga foliar de material particulado en el caso del Bosque Escuela Cacomixtle",
 "autores": "González Abrica, Aditi Galaxia",
 "zona": "Borde expuesto e interior del bosque, en tres especies: Schinus molle (pirul), Dodonaea viscosa (jarilla) y Ricinus communis (higuerilla).",
 "resumen": "Mide por gravimetría el material particulado retenido en las hojas. La carga foliar bajó en promedio 40.9 % del borde al interior. Schinus molle retuvo significativamente más partículas por área foliar que las otras dos especies; el contraste borde–interior fue significativo en D. viscosa (86.26 %) y R. communis (65.34 %). El bosque funciona como infraestructura verde que filtra partículas.",
@@ -718,7 +718,7 @@
 },
 {
 "id": "recorridos-interpretativos",
-"titulo": "Efectos de los recorridos interpretativos y jornadas de saneamiento sobre la percepción y el cuidado ambiental en el Bosque-Escuela El Cacomixtle",
+"titulo": "Efectos de los recorridos interpretativos y jornadas de saneamiento sobre la percepción y el cuidado ambiental en el Bosque-Escuela El Cacomixtle, San Luis Potosí, México.",
 "autores": "González González, Ángel Leonardo",
 "anio": 2026,
 "tipo": "Proyecto de curso",
