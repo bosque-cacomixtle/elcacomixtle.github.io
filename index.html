@@ -82,11 +82,11 @@ nav a.kids{color:var(--sol)}
 .lienzo canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #v-mapa .lienzo[hidden],.solo3d[hidden]{display:none!important}
 #mapa2d{background:#fff}#mapa2d .leaflet-control-attribution{font-size:11px}
-.pin2d{background:none;border:0}.pin2d i{display:block;width:26px;height:26px;margin:-34px 0 0 -13px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--coral);border:2px solid #fff;box-shadow:0 2px 6px #0006}.pin2d.sel i{outline:3px solid #fff;outline-offset:2px}
+.pin2d{background:none;border:0}.pin2d i{display:block;width:26px;height:26px;margin:-34px 0 0 -13px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pc,var(--coral));border:2px solid #fff;box-shadow:0 2px 6px #0006}.pin2d.sel i{outline:3px solid #fff;outline-offset:2px}
 #estado[hidden]{display:none}#estado{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;font-weight:700;color:var(--mute)}
 #pines{position:absolute;inset:0;pointer-events:none}
 .pin{position:absolute;left:0;top:0;pointer-events:auto;transform-origin:0 0;border:0;padding:0;background:none;min-height:0;cursor:pointer}
-.pin i{display:block;width:26px;height:26px;margin:-34px 0 0 -13px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--coral);border:2px solid #fff;box-shadow:0 2px 6px #0006}
+.pin i{display:block;width:26px;height:26px;margin:-34px 0 0 -13px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pc,var(--coral));border:2px solid #fff;box-shadow:0 2px 6px #0006}
 .pin.ref i,.pin2d.ref i{background:#9a9a9a;opacity:.85;transform:rotate(-45deg) scale(.8)}
 .pin.borrador i{background:#fff;border:2px dashed var(--coral)}
 .pin span{position:absolute;left:16px;top:-40px;white-space:nowrap;background:#000c;color:#fff;font-size:13px;padding:3px 8px;border-radius:6px;display:none}
@@ -135,6 +135,7 @@ input[type=range]{padding:0;border:0;accent-color:var(--coral);height:44px}
 #repo .anio{font:800 32px/1 "Barlow Semi Condensed",sans-serif;color:var(--turq)}
 #repo .tipo{display:block;font-size:13px;color:var(--mute);margin-top:6px}
 #repo p{margin:.5em 0 0;max-width:70ch}#repo .meta{font-size:14px;color:var(--mute)}
+#repo .zona-est{font-size:15px;background:var(--t-cielo);border-radius:10px;padding:8px 12px;max-width:70ch}
 #repo .galeria{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:12px;padding-bottom:6px}
 #repo .galeria a{flex:none;width:150px;scroll-snap-align:start;text-decoration:none;color:var(--mute);font-size:12px}
 #repo .galeria img{width:150px;height:150px;object-fit:cover;border-radius:12px;display:block;margin-bottom:4px}
@@ -525,6 +526,7 @@ const todos=()=>[...trabajos,...borradores.map(b=>({...b,_borrador:true}))];
 const fotoOK=f=>/^https?:\/\//.test(f)||/^[\w\-./]+\.(jpe?g|png|webp)$/i.test(f)&&!f.includes('..');
 const puntos=t=>(Array.isArray(t.sitios)?t.sitios:(t.sitio?[t.sitio]:[])).map((p,i)=>{const u=sitioUTM(p);return u?{E:u[0],N:u[1],nombre:String(p.nombre||''),foto:fotoOK(String(p.foto||''))?String(p.foto):'',video:/^[\w\-./]+\.mp4$/i.test(String(p.video||''))&&!String(p.video).includes('..')?String(p.video):'',nota:String(p.nota||''),prec:+p.precision||0,ref:!!p.referencia,i}:null}).filter(Boolean);
 const conSitio=()=>todos().filter(t=>puntos(t).length);
+const PAL=['#ff6f59','#2a9d8f','#e9b949','#6a4c93','#f4a261','#1d6fa3','#7fb069','#d62e6f','#8d6e63','#00a6a6','#b5651d','#5c6bc0'];const colorDe=t=>{const i=conSitio().findIndex(x=>x.id===t.id);return PAL[(i<0?0:i)%PAL.length]};
 const Repo={destino:null};
 const json=f=>fetch(f+'?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(f);return r.json()}).then(d=>Array.isArray(d)?d:[]).catch(()=>[]);
 
@@ -559,9 +561,9 @@ function pintarRepo(){
   $('#repo').innerHTML=vis.length?vis.map(t=>{const doi=t.doi?`<a href="https://doi.org/${encodeURI(String(t.doi).replace(/^https?:\/\/doi\.org\//,''))}">doi:${esc(t.doi)}</a>`:'';
     const enl=url(t.enlace)?`<a href="${url(t.enlace)}">Documento</a>`:'';
     return `<li id="t-${esc(t.id)}"><div><span class="anio">${esc(t.anio||'s/f')}</span><span class="tipo">${esc(t.tipo||'')}</span></div>
-    <div><h3>${esc(t.titulo)}${t._borrador?'<span class="etq">Borrador local</span>':''}${t.estado?`<span class="etq curso">${esc(t.estado)}</span>`:''}</h3>${t.subtitulo?`<p style="margin:.3em 0 0;font-weight:600">${esc(t.subtitulo)}</p>`:''}${t.autores?`<div class="meta">${esc(t.autores)}</div>`:''}${t.curso?`<p class="meta">${esc(t.curso)}</p>`:''}${t.resumen?`<p>${esc(t.resumen)}</p>`:''}${archivos(t)}
+    <div><h3>${esc(t.titulo)}${t._borrador?'<span class="etq">Borrador local</span>':''}${t.estado?`<span class="etq curso">${esc(t.estado)}</span>`:''}</h3>${t.subtitulo?`<p style="margin:.3em 0 0;font-weight:600">${esc(t.subtitulo)}</p>`:''}${t.autores?`<div class="meta">${esc(t.autores)}</div>`:''}${t.curso?`<p class="meta">${esc(t.curso)}</p>`:''}${t.zona?`<p class="zona-est"><b>Zona de estudio:</b> ${esc(t.zona)}</p>`:''}${t.resumen?`<p>${esc(t.resumen)}</p>`:''}${archivos(t)}
     ${doi||enl?`<p class="meta">${[doi,enl].filter(Boolean).join(' · ')}</p>`:''}${galeria(t)}</div>
-    <div>${puntos(t).length?`<button type="button" data-ver="${esc(t.id)}">Ver en el mapa</button>${puntos(t).filter(p=>!p.ref).length>1?`<span class="nota" style="display:block;margin-top:6px">${puntos(t).filter(p=>!p.ref).length} puntos de muestreo</span>`:''}`:'<span class="nota">Todo el bosque</span>'}</div></li>`}).join('')
+    <div>${puntos(t).length?`<button type="button" data-ver="${esc(t.id)}">Ver en el mapa</button>${puntos(t).filter(p=>!p.ref).length>1?`<span class="nota" style="display:block;margin-top:6px">${puntos(t).filter(p=>!p.ref).length} puntos de muestreo</span>`:''}`:(t.zona&&!/^Todo el bosque/.test(t.zona)?'<span class="nota">Ubicación en el mapa por agregar</span>':'<span class="nota">Todo el bosque</span>')}</div></li>`}).join('')
     :'<li><div></div><p>Ningún trabajo coincide con la búsqueda.</p><div></div></li>'}
 $('#buscar').addEventListener('input',pintarRepo);
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-tipo]');if(b){filtroTipo=b.dataset.tipo;pintarRepo()}});
@@ -770,17 +772,17 @@ const Mapa={pendiente:null,listo:false,activo:false};
   $('#lista-sitios').addEventListener('change',e=>{const c=e.target.closest('.ver-estudio');if(!c)return;if(c.checked)ocultos.delete(c.dataset.id);else ocultos.add(c.dataset.id);guardarVis();pintarSitios()});
   function pintarSitios(){
     const ls=conSitio();
-    $('#lista-sitios').innerHTML=ls.length?ls.map(t=>`<li class="sitio-fila"><input type="checkbox" class="ver-estudio" data-id="${esc(t.id)}" ${ocultos.has(t.id)?'':'checked'} ${verPuntos?'':'disabled'} aria-label="Mostrar puntos de ${esc(t.titulo)}"><button type="button" data-ir="${esc(t.id)}" data-p="0">${esc(t.titulo)}${puntos(t).filter(p=>!p.ref).length>1?` <span class="nota">· ${puntos(t).filter(p=>!p.ref).length} puntos</span>`:''}${t._borrador?' <span class="etq">Borrador</span>':''}</button></li>`).join('')
+    $('#lista-sitios').innerHTML=ls.length?ls.map(t=>`<li class="sitio-fila"><input type="checkbox" class="ver-estudio" style="accent-color:${colorDe(t)}" data-id="${esc(t.id)}" ${ocultos.has(t.id)?'':'checked'} ${verPuntos?'':'disabled'} aria-label="Mostrar puntos de ${esc(t.titulo)}"><button type="button" data-ir="${esc(t.id)}" data-p="0">${esc(t.titulo)}${puntos(t).filter(p=>!p.ref).length>1?` <span class="nota">· ${puntos(t).filter(p=>!p.ref).length} puntos</span>`:''}${t._borrador?' <span class="etq">Borrador</span>':''}</button></li>`).join('')
       :'<li class="nota">Aún no hay sitios de estudio con coordenadas. Usa “Registrar sitio” o agrega el campo <code>sitio</code> en <code>datos/trabajos.json</code>.</li>';
     pintar2d();
     if(!Mapa.listo)return;
     const cont=$('#pines');cont.replaceChildren();pines=[];
     while(anillos.children.length){const o=anillos.children.pop();o.geometry.dispose();o.material.dispose()}
     visibles().forEach(t=>puntos(t).forEach(p=>{const w=toWorld(p.E,p.N),h=alt(w.gi,w.gj)??0,et=p.nombre?`${t.titulo} · ${p.nombre}`:t.titulo;
-      const b=document.createElement('button');b.type='button';b.className='pin'+(p.ref?' ref':'')+(t._borrador?' borrador':'')+(sel===t.id+'|'+p.i?' sel':'');b.dataset.ir=t.id;b.dataset.p=p.i;
+      const b=document.createElement('button');b.type='button';b.className='pin'+(p.ref?' ref':'')+(t._borrador?' borrador':'')+(sel===t.id+'|'+p.i?' sel':'');b.dataset.ir=t.id;b.dataset.p=p.i;b.style.setProperty('--pc',colorDe(t));
       b.innerHTML='<i></i><span></span>';b.querySelector('span').textContent=et;b.setAttribute('aria-label',et);cont.append(b);pines.push({el:b,x:w.x,z:w.z,h});
       if(p.prec>0){const v=[];let last=h;for(let k=0;k<=72;k++){const a=k/72*Math.PI*2,X=w.x+Math.cos(a)*p.prec,Z=w.z+Math.sin(a)*p.prec,hh=alt(X/cx+(W-1)/2,Z/cy+(H-1)/2);if(hh!=null)last=hh;v.push(X,last+.8,Z)}
-        const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(v,3));anillos.add(new THREE.Line(lg,new THREE.LineBasicMaterial({color:p.ref?0x8a8a8a:0xff6f59})))}}));
+        const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(v,3));anillos.add(new THREE.Line(lg,new THREE.LineBasicMaterial({color:p.ref?0x8a8a8a:new THREE.Color(colorDe(t))})))}}));
     moverPines()}
   function moverPines(){const w=lienzo.clientWidth,h=lienzo.clientHeight;for(const p of pines){pv.set(p.x,p.h*exag,p.z).project(camera);
     const vis=pv.z<1&&Math.abs(pv.x)<1.1&&Math.abs(pv.y)<1.1;p.el.style.display=vis?'':'none';if(vis)p.el.style.transform=`translate(${(pv.x+1)/2*w}px,${(1-pv.y)/2*h}px)`}}
@@ -897,8 +899,8 @@ const Mapa={pendiente:null,listo:false,activo:false};
     m2.fitBounds(B);m2.setMaxBounds(L.latLngBounds(B).pad(.3));capa2=L.layerGroup().addTo(m2);pintar2d();if(yo&&yo.dentro)dibujarYo2d()}
   function pintar2d(){if(!capa2)return;capa2.clearLayers();
     visibles().forEach(t=>puntos(t).forEach(p=>{const ll=[p.N,p.E],et=p.nombre?`${t.titulo} · ${p.nombre}`:t.titulo;
-      if(p.prec>0)L.circle(ll,{radius:p.prec,color:p.ref?'#8a8a8a':'#ff6f59',weight:2,dashArray:p.ref?'4 4':null,fillOpacity:p.ref?.05:.12,interactive:false}).addTo(capa2);
-      const mk=L.marker(ll,{icon:L.divIcon({className:'pin2d'+(p.ref?' ref':'')+(sel===t.id+'|'+p.i?' sel':''),html:'<i></i>',iconSize:[0,0]}),title:et,keyboard:true}).addTo(capa2);
+      if(p.prec>0)L.circle(ll,{radius:p.prec,color:p.ref?'#8a8a8a':colorDe(t),weight:2,dashArray:p.ref?'4 4':null,fillOpacity:p.ref?.05:.12,interactive:false}).addTo(capa2);
+      const mk=L.marker(ll,{icon:L.divIcon({className:'pin2d'+(p.ref?' ref':'')+(sel===t.id+'|'+p.i?' sel':''),html:`<i style="--pc:${colorDe(t)}"></i>`,iconSize:[0,0]}),title:et,keyboard:true}).addTo(capa2);
       mk.bindTooltip(et,{direction:'top',offset:[14,-34]});mk.on('click',()=>ficha(t.id,p.i))}))}
   function irA2d(id){const t=todos().find(x=>x.id===id);if(!t||!m2)return;const ps=puntos(t);if(!ps.length)return;
     if(ps.length===1)m2.flyTo([ps[0].N,ps[0].E],1.5);else m2.flyToBounds(L.latLngBounds(ps.map(p=>[p.N,p.E])).pad(.3));ficha(id)}

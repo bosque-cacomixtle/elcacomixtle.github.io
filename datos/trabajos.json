@@ -141,5 +141,593 @@
 "doi": "",
 "enlace": "",
 "sitio": null
+},
+{
+"id": "suelos-fisicoquimica-diego-coronado",
+"titulo": "Caracterización fisicoquímica de suelos en el Bosque Escuela “El Cacomixtle”",
+"autores": "Coronado Osornio, Diego",
+"zona": "10 puntos de muestreo (P1–P10) repartidos a lo largo del polígono del bosque, incluidos sitios cercanos a un antiguo tiradero de basura.",
+"resumen": "Evalúa si la cercanía a basura y residuos domésticos modifica la química del suelo. En 10 muestras se midieron porosidad, densidades, contenido de agua, conductividad eléctrica (CE) y pH. Los puntos P3 y P6, los más húmedos, tuvieron la CE más alta (1719 y 408.4 µS/cm); P3 está junto a un tiradero, lo que sugiere sales e iones aportados por lixiviados de los residuos.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290851.8,
+"N": 2450860.5,
+"precision": 5,
+"nombre": "P1",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290768.8,
+"N": 2450832.5,
+"precision": 5,
+"nombre": "P2",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290647.5,
+"N": 2450677.8,
+"precision": 5,
+"nombre": "P3",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290359.1,
+"N": 2450576.8,
+"precision": 5,
+"nombre": "P4",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290496.0,
+"N": 2450514.0,
+"precision": 5,
+"nombre": "P5",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290553.2,
+"N": 2450527.5,
+"precision": 5,
+"nombre": "P6",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290443.3,
+"N": 2450461.2,
+"precision": 5,
+"nombre": "P7",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290545.3,
+"N": 2450422.0,
+"precision": 5,
+"nombre": "P8",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290538.6,
+"N": 2450359.2,
+"precision": 5,
+"nombre": "P9",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+},
+{
+"E": 290517.3,
+"N": 2450312.2,
+"precision": 5,
+"nombre": "P10",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (mismo ortomosaico del dron)."
+}
+],
+"curso": ""
+},
+{
+"id": "liquenes-corticicolas",
+"titulo": "Líquenes corticícolas en el Bosque Escuela: abundancia y riqueza en bosque y matorral",
+"autores": "Melina (apellido por confirmar)",
+"zona": "Dos tipos de vegetación (bosque y matorral), sobre los caminos del polígono; 52 ejemplares de Dodonaea viscosa (arbusto) y Neltuma laevigata (árbol).",
+"resumen": "Compara la riqueza y la abundancia de líquenes en troncos con una gradilla de 10 cuadros, entre bosque y matorral y entre árboles y arbustos (13 ejemplares por grupo, noviembre de 2026). Con pruebas de Mann-Whitney no hubo diferencias entre zonas (abundancia p = 0.61; riqueza p = 0.88) ni entre árboles y arbustos. Se propone aumentar réplicas, sitios y temporadas.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [],
+"curso": ""
+},
+{
+"id": "metales-cd-pb-as",
+"titulo": "Distribución de la concentración de Cd, Pb y As en el suelo del Bosque Escuela El Cacomixtle",
+"autores": "Dávila Orozco, Dulce Coral",
+"zona": "10 muestras compuestas de suelo (5 submuestras cada una, NMX-AA-132-SCFI-2016), comparando un sector Exterior junto a Av. Sierra Leona y un sector Interior con más dosel.",
+"resumen": "Pregunta si la cercanía al complejo minero-metalúrgico IMMSA explica la concentración de metales en el suelo. Por espectrofotometría de absorción atómica no se halló una tendencia con la distancia a IMMSA. El sector Exterior tuvo más arsénico (154.45 vs 35.80 ppm; p = 0.0037) y plomo (267.49 vs 203.45 ppm; p = 0.027) que el Interior; el cadmio no difirió. Se sugiere evaluar remediación y ampliar el muestreo.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290367.3,
+"N": 2450582.5,
+"precision": 5,
+"nombre": "S1",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290417.5,
+"N": 2450534.2,
+"precision": 5,
+"nombre": "S2",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290480.1,
+"N": 2450473.5,
+"precision": 5,
+"nombre": "S3",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290547.7,
+"N": 2450418.5,
+"precision": 5,
+"nombre": "S4",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290536.7,
+"N": 2450356.0,
+"precision": 5,
+"nombre": "S5",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290550.4,
+"N": 2450298.0,
+"precision": 5,
+"nombre": "S6",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290546.3,
+"N": 2450530.8,
+"precision": 5,
+"nombre": "S7",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290650.4,
+"N": 2450674.8,
+"precision": 5,
+"nombre": "S8",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290693.0,
+"N": 2450722.8,
+"precision": 5,
+"nombre": "S9",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+},
+{
+"E": 290777.9,
+"N": 2450861.5,
+"precision": 5,
+"nombre": "S10",
+"nota": "Ubicación aproximada: georreferenciada a partir del mapa de su presentación (ortomosaico del dron con malla UTM)."
+}
+],
+"curso": ""
+},
+{
+"id": "suelos-nativos-invasores",
+"titulo": "Factores físicos, químicos y biológicos de suelos asociados a árboles nativos e invasores de ecosistemas urbanos en San Luis Potosí",
+"autores": "Medrano Vázquez, Mario Fabrizio",
+"zona": "5 sitios con 3 réplicas y 4 submuestras cada uno, bajo árboles nativos e introducidos. En su mapa aparecen 5 puntos verdes (parte norte) y 5 rojos (parte sur).",
+"resumen": "Compara el suelo bajo plantas nativas e invasoras: pH, temperatura, humedad, contenido de agua, textura y potencial de actividad nitrogenasa (fijación de nitrógeno). Los resultados indican que las plantas nativas se asocian a suelos con mejor retención de agua y mayor capacidad de fijar nitrógeno. Faltan estudios microbianos, enzimáticos y de nutrientes para completar el perfil.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290579.1,
+"N": 2450782.9,
+"precision": 10,
+"nombre": "Punto verde 1",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290659.0,
+"N": 2450819.5,
+"precision": 10,
+"nombre": "Punto verde 2",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290762.2,
+"N": 2450814.5,
+"precision": 10,
+"nombre": "Punto verde 3",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290817.2,
+"N": 2450879.4,
+"precision": 10,
+"nombre": "Punto verde 4",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290890.4,
+"N": 2450831.1,
+"precision": 10,
+"nombre": "Punto verde 5",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290559.1,
+"N": 2450539.9,
+"precision": 10,
+"nombre": "Punto rojo 1",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290462.5,
+"N": 2450493.3,
+"precision": 10,
+"nombre": "Punto rojo 2",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290566.8,
+"N": 2450492.7,
+"precision": 10,
+"nombre": "Punto rojo 3",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290495.8,
+"N": 2450360.1,
+"precision": 10,
+"nombre": "Punto rojo 4",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+},
+{
+"E": 290534.1,
+"N": 2450305.2,
+"precision": 10,
+"nombre": "Punto rojo 5",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~10 m). La presentación no explica qué significan los colores verde y rojo."
+}
+],
+"curso": ""
+},
+{
+"id": "ovitrampas-mosquitos",
+"titulo": "Oviposición de mosquitos en ovitrampas con agua pluvial y residual del Bosque Escuela Cacomixtle",
+"autores": "Vélez Revilla, Ivanna Paulina",
+"zona": "11 pares de ovitrampas (agua pluvial / agua residual) distribuidos en el bosque; dos muestreos: 18–25 de noviembre y 29 de noviembre–4 de diciembre de 2026. Su mapa usa otra imagen de fondo y es muy pequeño para ubicar las trampas con confianza; faltan sus coordenadas.",
+"resumen": "Compara la presencia de estadios inmaduros de mosquitos en ovitrampas con agua de lluvia y con agua residual, midiendo pH, temperatura, conductividad y sólidos disueltos. Se registraron 18 larvas (8 en agua pluvial y 10 en residual), sin diferencias significativas. El agua residual tuvo más sólidos disueltos y conductividad, pero no se relacionaron con la abundancia larval.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [],
+"curso": ""
+},
+{
+"id": "dieta-zorra-gris",
+"titulo": "Dieta de la zorra gris y presencia de plásticos en sus heces dentro del Bosque Escuela El Cacomixtle",
+"autores": "Martínez Santos, Karla Azucena",
+"curso": "Fundamentos de Ecología y Cambio Ambiental Global (Maestría en Ciencias Ambientales, IPICYT)",
+"zona": "Recorrido fijo con 4 sitios de heces frecuentes: puente atrás de la escuela de música (30 heces), camino atrás de la escuela (18), camino de entrada al IPICYT (14) y atrás del IMPLAN (13); 9, 10, 16 y 17 de octubre de 2026.",
+"resumen": "Describe la dieta de la zorra gris a partir de 75 heces y busca plásticos en ellas. La dieta se basa en insectos y semillas, sobre todo de higuerilla y pirul. El peso de las heces no dependió del número de semillas. Se encontró plástico en 1 de 75 heces (1.3 %; IC 95 %: 0.03–7.2 %), en el camino de entrada al IPICYT.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290198.0,
+"N": 2450599.3,
+"precision": 15,
+"nombre": "Sitio de heces 1",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~15 m). Falta confirmar qué nombre corresponde a cada punto."
+},
+{
+"E": 290312.6,
+"N": 2450576.9,
+"precision": 15,
+"nombre": "Sitio de heces 2",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~15 m). Falta confirmar qué nombre corresponde a cada punto."
+},
+{
+"E": 290441.4,
+"N": 2450490.1,
+"precision": 15,
+"nombre": "Sitio de heces 3",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~15 m). Falta confirmar qué nombre corresponde a cada punto."
+},
+{
+"E": 290574.2,
+"N": 2450565.5,
+"precision": 15,
+"nombre": "Sitio de heces 4",
+"nota": "Ubicación aproximada, leída del mapa de su presentación (error posible de ~15 m). Falta confirmar qué nombre corresponde a cada punto."
+}
+]
+},
+{
+"id": "material-particulado-foliar",
+"titulo": "Variación y atenuación espacial de la carga foliar de material particulado en el Bosque Escuela Cacomixtle",
+"autores": "González Abrica, Aditi Galaxia",
+"zona": "Borde expuesto e interior del bosque, en tres especies: Schinus molle (pirul), Dodonaea viscosa (jarilla) y Ricinus communis (higuerilla).",
+"resumen": "Mide por gravimetría el material particulado retenido en las hojas. La carga foliar bajó en promedio 40.9 % del borde al interior. Schinus molle retuvo significativamente más partículas por área foliar que las otras dos especies; el contraste borde–interior fue significativo en D. viscosa (86.26 %) y R. communis (65.34 %). El bosque funciona como infraestructura verde que filtra partículas.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290272.8,
+"N": 2450572.9,
+"precision": 10,
+"nombre": "S1 (borde)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290315.2,
+"N": 2450538.3,
+"precision": 10,
+"nombre": "S2 (borde)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290372.3,
+"N": 2450493.7,
+"precision": 10,
+"nombre": "S3 (borde)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290497.7,
+"N": 2450552.7,
+"precision": 10,
+"nombre": "S5 (borde)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290567.3,
+"N": 2450587.1,
+"precision": 10,
+"nombre": "S6 (borde)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290444.1,
+"N": 2450496.8,
+"precision": 10,
+"nombre": "S4 (interior)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290456.4,
+"N": 2450422.6,
+"precision": 10,
+"nombre": "S7 (interior)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+},
+{
+"E": 290483.3,
+"N": 2450367.1,
+"precision": 10,
+"nombre": "S8 (interior)",
+"nota": "Ubicación aproximada: leída de la miniatura del mapa de su presentación (error posible de ~10 m; numeración leída de un mapa pequeño)."
+}
+],
+"curso": ""
+},
+{
+"id": "microplasticos-suelo",
+"titulo": "Cuantificación y caracterización de microplásticos en el suelo del Bosque Escuela El Cacomixtle",
+"autores": "Schiavon Banck, Mariana",
+"zona": "11 puntos distribuidos de manera uniforme sobre el ortomosaico de dron (3 cm/px), cuadrantes de 20 × 20 cm a 5 cm de profundidad; 14 y 20 de noviembre de 2026, antes y después de la jornada de limpieza. Su mapa muestra 10 de los 11 puntos, los mismos P1–P10 del estudio de suelos de Diego Coronado.",
+"resumen": "Separa microplásticos (1–5 mm) del suelo por tamizado y flotación en NaCl, y los relaciona con pH, temperatura y humedad. De 61 partículas, 56 % fueron fragmentos, 21 % películas, 13 % espumas y 10 % fibras. Solo los puntos 3, 9 y 11 tuvieron detecciones; la densidad no cambió tras la limpieza (Wilcoxon p = 1.0) y no hubo un patrón claro con las propiedades del suelo.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290851.8,
+"N": 2450860.5,
+"precision": 5,
+"nombre": "P1",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290768.8,
+"N": 2450832.5,
+"precision": 5,
+"nombre": "P2",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290647.5,
+"N": 2450677.8,
+"precision": 5,
+"nombre": "P3",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290359.1,
+"N": 2450576.8,
+"precision": 5,
+"nombre": "P4",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290496.0,
+"N": 2450514.0,
+"precision": 5,
+"nombre": "P5",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290553.2,
+"N": 2450527.5,
+"precision": 5,
+"nombre": "P6",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290443.3,
+"N": 2450461.2,
+"precision": 5,
+"nombre": "P7",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290545.3,
+"N": 2450422.0,
+"precision": 5,
+"nombre": "P8",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290538.6,
+"N": 2450359.2,
+"precision": 5,
+"nombre": "P9",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+},
+{
+"E": 290517.3,
+"N": 2450312.2,
+"precision": 5,
+"nombre": "P10",
+"nota": "Ubicación aproximada: su mapa muestra los mismos puntos que el estudio de suelos de Diego Coronado; aquí se usan esas coordenadas."
+}
+],
+"curso": ""
+},
+{
+"id": "microclima-dosel-relieve",
+"titulo": "Un bosque, muchos microclimas: dosel, relieve y temperatura del aire en el Bosque Escuela Cacomixtle",
+"autores": "Rivera Muñiz, V. E.",
+"zona": "9 registradores de temperatura HOBO (H01–H10, sin H05) a 2 m de altura, distribuidos en el corredor arbolado; 14–17 y 20–23 de noviembre de 2026.",
+"resumen": "Evalúa cómo el dosel y el relieve explican la variación de la temperatura del aire. Entre sitios hubo 3.1 °C de diferencia en la mínima nocturna y 6.2 °C en la máxima diurna, y el patrón se repitió en ambas campañas (ρ = 0.90). Los sitios con dosel más abierto tuvieron noches más frías (ρ = −0.72; p = 0.037). El relieve predijo mejor la temperatura nocturna que el dosel (error de 0.81 °C contra 1.00 °C).",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [
+{
+"E": 290863.4,
+"N": 2450882.5,
+"precision": 10,
+"nombre": "H01",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290767.6,
+"N": 2450847.4,
+"precision": 10,
+"nombre": "H02",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290658.5,
+"N": 2450696.7,
+"precision": 10,
+"nombre": "H03",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290315.8,
+"N": 2450556.1,
+"precision": 10,
+"nombre": "H04",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290548.3,
+"N": 2450539.1,
+"precision": 10,
+"nombre": "H06",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290454.8,
+"N": 2450463.1,
+"precision": 10,
+"nombre": "H07",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290547.6,
+"N": 2450425.2,
+"precision": 10,
+"nombre": "H08",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290530.6,
+"N": 2450367.3,
+"precision": 10,
+"nombre": "H09",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+},
+{
+"E": 290519.7,
+"N": 2450287.1,
+"precision": 10,
+"nombre": "H10",
+"nota": "Ubicación aproximada del registrador HOBO, leída del mapa de su presentación (error posible de ~10 m)."
+}
+],
+"curso": ""
+},
+{
+"id": "parasitos-aves",
+"titulo": "Estructuras parasitarias en aves migratorias y residentes de un ecosistema urbano",
+"autores": "Garduño Orozco, Diego",
+"zona": "Redes de niebla en el Bosque Escuela Cacomixtle: 3 campañas de 9 h (14–16 de noviembre de 2026).",
+"resumen": "Compara parásitos y microplásticos en 14 aves (8 migratorias de 7 especies y 6 residentes de 3 especies) usando frotis de sangre, heces y plumas. No hubo hemoparásitos. Las migratorias mostraron más positividad en heces (75 % vs 33 %) y plumas (75 % vs 50 %), sin diferencia significativa (Fisher p = 0.28 y 0.58). Ambos grupos están expuestos a partículas plásticas del ambiente urbano.",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"sitios": [],
+"curso": ""
+},
+{
+"id": "recorridos-interpretativos",
+"titulo": "Efectos de los recorridos interpretativos y jornadas de saneamiento sobre la percepción y el cuidado ambiental en el Bosque-Escuela El Cacomixtle",
+"autores": "González González, Ángel Leonardo",
+"anio": 2026,
+"tipo": "Proyecto de curso",
+"estado": "Trabajo en curso",
+"doi": "",
+"enlace": "",
+"curso": "",
+"sitios": [],
+"zona": "Todo el bosque: senderos internos (recorrido interpretativo guiado de unas 2 horas, 3 de diciembre de 2026) y la jornada de saneamiento ecológico (noviembre–diciembre de 2026).",
+"resumen": "Evalúa cómo dos actividades de educación ambiental no formal influyen en la percepción y el cuidado del bosque. En la jornada de saneamiento (48 voluntarios), 96.4 % mostró disposición al cuidado ambiental, pero solo 55.7 % conocía el modelo de Bosque-Escuela. En el recorrido guiado (11 participantes, encuesta Likert de 10 preguntas antes y después) no hubo cambio global significativo (Wilcoxon W = 14.0, p = 1.000; efecto techo), aunque aumentó la valoración del estado de conservación (Δ = +0.28) y bajó la autoevaluación del impacto propio (Δ = −0.37), señal de autocrítica."
 }
 ]
